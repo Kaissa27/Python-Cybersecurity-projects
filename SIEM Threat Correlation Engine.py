@@ -1,6 +1,6 @@
 import time
 
-# Base class for all security events
+# Base class for all security events 
 class SecurityEvent:
     def __init__(self, source_ip, event_type, severity):
         self.source_ip = source_ip
